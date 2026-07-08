@@ -17,7 +17,23 @@ main {
     padding: 20px 0;
 }
 
-a {
+section {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    margin-top: 0;
     color: #333;
-    text-decoration: underline;
+}
+
+a:hover {
+    color: #007acc;
+}
+
+p {
+    margin: 10px 0;
 }
