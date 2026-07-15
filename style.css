@@ -37,3 +37,21 @@ a:hover {
 p {
     margin: 10px 0;
 }
+
+nav {
+    background-color: #34495e;
+    padding: 10px 20px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95em;
+    font-weight: bold;
+}
